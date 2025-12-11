@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>'C to 'F</title>
+</head>
+<body>
+<input type="number" name="Celsius" id="c"></input>
+<button name="chuyển đổi" id="demo">Chuyển đổi</button>
+<script>
+    let demo = document.getElementById("demo");
+    demo.addEventListener("click", celsius);
+    function celsius() {
+    let c = parseInt(document.getElementById("c").value);
+    let f = c*9/5+32;
+    document.write("Độ F là " + f );
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Điểm sinh viên</title>
+</head>
+<body>
+<script>
+    let physics;
+    let chemistry;
+    let biology;
+    physics = prompt ("Nhập điểm Lý:");
+    chemistry = prompt ("Nhập điểm Hóa:");
+    biology = prompt ("Nhập điểm Sinh:");
+    let p = parseInt(physics);
+    let c = parseInt(chemistry);
+    let b = parseInt(biology);
+    let sum = p+c+b;
+    let avg = sum/3;
+    document.write("Điểm trung bình là " + avg + ", Điểm tổng là " + sum);
+</script>
+</body>
+</html>
